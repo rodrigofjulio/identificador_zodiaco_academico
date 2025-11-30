@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<signos>
+  <signo>
+    <dataInicio>21/03</dataInicio><dataFim>20/04</dataFim>
+    <signoNome>Áries</signoNome><elemento>Fogo</elemento>
+    <descricao>Áries é corajoso, dinâmico e independente.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>21/04</dataInicio><dataFim>20/05</dataFim>
+    <signoNome>Touro</signoNome><elemento>Terra</elemento>
+    <descricao>Touro é paciente, confiável e ligado ao conforto.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>21/05</dataInicio><dataFim>20/06</dataFim>
+    <signoNome>Gêmeos</signoNome><elemento>Ar</elemento>
+    <descricao>Gêmeos é comunicativo, curioso e adaptável.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>21/06</dataInicio><dataFim>22/07</dataFim>
+    <signoNome>Câncer</signoNome><elemento>Água</elemento>
+    <descricao>Câncer é sensível, protetor e emocionalmente profundo.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>23/07</dataInicio><dataFim>22/08</dataFim>
+    <signoNome>Leão</signoNome><elemento>Fogo</elemento>
+    <descricao>Leão é confiante, generoso e gosta de brilhar.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>23/08</dataInicio><dataFim>22/09</dataFim>
+    <signoNome>Virgem</signoNome><elemento>Terra</elemento>
+    <descricao>Virgem é analítico, prático e detalhista.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>23/09</dataInicio><dataFim>22/10</dataFim>
+    <signoNome>Libra</signoNome><elemento>Ar</elemento>
+    <descricao>Libra busca equilíbrio, harmonia e boa convivência.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>23/10</dataInicio><dataFim>21/11</dataFim>
+    <signoNome>Escorpião</signoNome><elemento>Água</elemento>
+    <descricao>Escorpião é intenso, misterioso e transformador.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>22/11</dataInicio><dataFim>21/12</dataFim>
+    <signoNome>Sagitário</signoNome><elemento>Fogo</elemento>
+    <descricao>Sagitário é otimista, livre e amante da aventura.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>22/12</dataInicio><dataFim>19/01</dataFim>
+    <signoNome>Capricórnio</signoNome><elemento>Terra</elemento>
+    <descricao>Capricórnio é disciplinado, responsável e ambicioso.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>20/01</dataInicio><dataFim>18/02</dataFim>
+    <signoNome>Aquário</signoNome><elemento>Ar</elemento>
+    <descricao>Aquário é inovador, independente e humanitário.</descricao>
+  </signo>
+  <signo>
+    <dataInicio>19/02</dataInicio><dataFim>20/03</dataFim>
+    <signoNome>Peixes</signoNome><elemento>Água</elemento>
+    <descricao>Peixes é empático, sonhador e intuitivo.</descricao>
+  </signo>
+</signos>

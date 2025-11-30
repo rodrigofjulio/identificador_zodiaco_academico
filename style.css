@@ -1,0 +1,20 @@
+/* Centraliza e estiliza conteúdo */
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f8f9fa;
+}
+.container > .card {
+  margin-bottom: 2rem;
+}
+.card .card-body { text-align: center; }
+
+/* Estilos suaves por elemento */
+.element-fire { background-color: #fff3ef; }    /* fogo - pêssego muito suave */
+.element-earth { background-color: #f3fff6; }   /* terra - verde menta suave */
+.element-air { background-color: #f2fbff; }     /* ar - azul bem claro */
+.element-water { background-color: #f6f5ff; }   /* água - lavanda muito suave */
+
+/* Ajustes responsivos */
+@media (max-width: 576px) {
+  .form-control.w-75 { width: 100% !important; }
+}
